@@ -32,9 +32,9 @@
 <!-- ============ HERO ============ -->
 <header class="hero" id="top">
   <div class="hero-bg" aria-hidden="true">
-    <video class="hero-video" autoplay muted loop playsinline preload="auto">
-      <source src="assets/images/854116-hd_1920_1080_25fps.mp4" type="video/mp4">
-    </video>
+    <!-- src is set by JS so phones never download the desktop file; poster shows until it plays -->
+    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline
+           disablepictureinpicture preload="metadata" poster="assets/images/hero-poster.jpg"></video>
   </div>
   <div class="wrap hero-grid">
     <div>
@@ -265,6 +265,21 @@
 <div class="mobile-book"><a class="btn btn-gold" href="#book">Book a Session</a></div>
 
 <script>
+// hero video: pick the right cut, respect reduced motion / data saver, fall back to poster
+(function(){
+  const v=document.getElementById('heroVideo'); if(!v) return;
+  const small=window.matchMedia('(max-width:640px)').matches;
+  if(small) v.poster='assets/images/hero-poster-mobile.jpg';
+  const conn=navigator.connection||{};
+  const stingy=conn.saveData===true||/^(slow-)?2g$/.test(conn.effectiveType||'');
+  // iOS Low Power Mode rejects play() — the poster stays up, which is a fine hero either way
+  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches||stingy) return;
+  v.src=small?'assets/video/hero-mobile.mp4':'assets/video/hero.mp4';
+  const go=()=>{const p=v.play(); if(p) p.catch(()=>{});};
+  go();
+  // iOS pauses backgrounded video and doesn't always resume on return
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&v.paused) go();});
+})();
 // pill toggles
 document.querySelectorAll('.state-pills .pill').forEach(p=>{
   p.addEventListener('click',()=>{
