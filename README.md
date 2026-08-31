@@ -1,6 +1,6 @@
 # Modern Trauma & EMDR Counseling - Website
 
-Six-page static site. No build step.
+Eight-page static site. No build step.
 
 ## Previewing locally
 
@@ -24,6 +24,8 @@ and opens YouTube in a new tab instead, but the inline player only works over ht
 - about.html - bio, welcome video, licenses & certifications
 - rates.html - rates, insurance, booking steps, FAQ
 - contact.html - booking flow (state + session type -> Headway link)
+- privacy.html - website privacy policy
+- terms.html - website terms of service
 
 ## Stack
 
@@ -39,11 +41,10 @@ Brand palette: espresso `#4A4038`, caramel `#B0895A`, tan `#E0D2C0`, oat `#EDE4D
 
 ## Licenses shown on about.html
 
-Transcribed from Stacey's LinkedIn credentials (NY LMHC 017265, NJ LPC 37PC01138700,
+Transcribed from Stacey's LinkedIn credentials (NJ LPC 37PC01138700,
 VA LPC 0701015759, NC LCMHC 21307, NBCC NCC/CCMHC 1627944).
 
-Confirm renewal dates before each deploy - the VA and NC entries listed renewal
-dates of Jun 2026, so verify both are current before advertising those states.
+Confirm remaining licenses are current before each deploy.
 
 ## TODO
 
