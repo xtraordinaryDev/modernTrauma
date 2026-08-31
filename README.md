@@ -61,7 +61,7 @@ Confirm remaining licenses are current before each deploy.
 
 Canonical URLs, Open Graph tags, and `sitemap.xml` assume the live domain is:
 
-`https://moderntraumacounseling.com`
+`https://moderntraumatherapy.com`
 
 If the site goes live on a different host (www, Netlify subdomain, GitHub Pages), update that origin in:
 
@@ -73,6 +73,6 @@ If the site goes live on a different host (www, Netlify subdomain, GitHub Pages)
 
 After deploy:
 
-1. Submit `https://moderntraumacounseling.com/sitemap.xml` in [Google Search Console](https://search.google.com/search-console) and Bing Webmaster Tools.
+1. Submit `https://moderntraumatherapy.com/sitemap.xml` in [Google Search Console](https://search.google.com/search-console) and Bing Webmaster Tools.
 2. Confirm the homepage, About, and EMDR pages are indexed.
 3. Add a Google Business Profile only if there is a real public address; this practice is telehealth-only.

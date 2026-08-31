@@ -3,4 +3,4 @@ Allow: /
 
 Disallow: /.shots/
 
-Sitemap: https://moderntraumacounseling.com/sitemap.xml
+Sitemap: https://moderntraumatherapy.com/sitemap.xml
