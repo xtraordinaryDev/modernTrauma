@@ -1,6 +1,6 @@
 # Modern Trauma & EMDR Counseling - Website
 
-Eight-page static site. No build step.
+Nine-page static site. No build step.
 
 ## Previewing locally
 
@@ -21,6 +21,7 @@ and opens YouTube in a new tab instead, but the inline player only works over ht
 - index.html - homepage (hero, meet Stacey, who we help, EMDR band, booking, FAQ)
 - emdr.html - EMDR explained (phases, telehealth EMDR)
 - specialties.html - 6 specialties
+- charlottesville.html - in-person office (UVA students + nearby teens, young adults, women)
 - about.html - bio, welcome video, licenses & certifications
 - rates.html - rates, insurance, booking steps, FAQ
 - contact.html - booking flow (state + session type -> Headway link)
@@ -75,4 +76,4 @@ After deploy:
 
 1. Submit `https://moderntraumatherapy.com/sitemap.xml` in [Google Search Console](https://search.google.com/search-console) and Bing Webmaster Tools.
 2. Confirm the homepage, About, and EMDR pages are indexed.
-3. Add a Google Business Profile only if there is a real public address; this practice is telehealth-only.
+3. Create or update a Google Business Profile for the Charlottesville office: 501 Faulconer Dr Ste 2C, Charlottesville, VA 22903.
