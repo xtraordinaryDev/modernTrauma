@@ -36,6 +36,34 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://moderntraumatherapy.com/resources.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moderntraumatherapy.com/blog.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moderntraumatherapy.com/blog-therapy-first-year-college.html</loc>
+    <lastmod>2026-09-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://moderntraumatherapy.com/blog-grounding-when-your-body-gets-there-first.html</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://moderntraumatherapy.com/blog-what-an-emdr-session-feels-like.html</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://moderntraumatherapy.com/privacy.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

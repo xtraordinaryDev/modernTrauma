@@ -65,3 +65,31 @@
     });
   });
 })();
+
+// Blog topic filter. Progressive enhancement: with JS off every post stays visible.
+(function () {
+  var filters = document.getElementById('blogFilters');
+  var grid = document.getElementById('blogGrid');
+  if (!filters || !grid) return;
+
+  var chips = filters.querySelectorAll('.f-chip');
+  var cards = grid.querySelectorAll('.post-card');
+  var empty = document.getElementById('noPosts');
+
+  function apply(cat) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var match = cat === 'all' || card.dataset.cat === cat;
+      card.hidden = !match;
+      if (match) { shown++; card.classList.add('in'); }
+    });
+    chips.forEach(function (c) {
+      c.setAttribute('aria-pressed', String(c.dataset.filter === cat));
+    });
+    if (empty) empty.hidden = shown > 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () { apply(chip.dataset.filter); });
+  });
+})();
